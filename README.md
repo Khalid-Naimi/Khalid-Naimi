@@ -8,7 +8,7 @@ I use AI coding tools such as Claude Code in my daily work and in my own project
 
 - [humanoid-football-rl](https://github.com/Khalid-Naimi/humanoid-football-rl): a simulated humanoid robot learning to walk, kick and get up with reinforcement learning (Python, MuJoCo). Work in progress.
 - [clublytics-core](https://github.com/Khalid-Naimi/clublytics-core): source excerpt of clublytics.app, a stats site for EA FC Pro Clubs (TypeScript, with tests).
-- [erp-grpc-gateway](https://github.com/Khalid-Naimi/erp-grpc-gateway): a Java gRPC gateway between a web shop and an ERP system (university project).
+- [erp-grpc-gateway](https://github.com/Khalid-Naimi/erp-grpc-gateway): a Java gRPC gateway between a web shop and an ERP system. Two-person university project with Mohamed Hafidi: I wrote the Stock service, server setup, build and Docker; he wrote the Order and Product services.
 
 Most of my other work is private (client and personal projects).
 
